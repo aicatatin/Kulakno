@@ -1,0 +1,6 @@
+{
+  "name": "Kulakno — Katalog Buying Group UMKM",
+  "description": "Platform katalog pre-order kulakan kolektif untuk UMKM dengan manajemen slot PO, simulasi DP, tagihan COD, dan panel admin terintegrasi.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
